@@ -10,7 +10,7 @@ The graphic shows the class-hierarchy of Examples (named TestData in the code). 
 
 The class-hierarchy for the test-results is similarly structured.
 
-image::wiki/EnProLivingDoc/livingdoc/files/architecture.svg[architecture]
+image::EnProLivingDoc/livingdoc/files/architecture.svg[architecture]
 
 ## Testflow
 
@@ -22,7 +22,7 @@ LivingDoc extends the JUnit-engine to execute the tests.
 
 The outcome are results (for details of the types of results, check the graphic above). These results are used to create reports in html or json form. The report types are also extendable (See #29).
 
-image::.wiki/EnProLivingDoc/livingdoc/files/testprocess.svg[testprocess]
+image:files/testprocess.svg[testprocess]
   
 ## Submodules
 
