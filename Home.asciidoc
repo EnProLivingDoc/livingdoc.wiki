@@ -10,7 +10,7 @@
 This is an overview of the documentation for LivingDoc. It contains two big sections:
 
 *  The {base_url}/livingdoc-documentation/src/docs/asciidoc/index.adoc[End-User Documentation] focuses on topics that are relevant for users of LivingDoc 2, either test engineers or business experts. Its ASCIIDoc-based source is included in the repository.
-*  The link:Developer-Documentation[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains [architectural decisions]({base_url}/doc/decisions) besides other [documents]({base_url}/doc) and the code documentation is extracted to [GitLab Pages](http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/).
+*  The link:Developer-Documentation[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains {base_url}/doc/decisions[architectural decisions] besides other {base_url}/doc[documents] and the code documentation is extracted to http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/[GitLab Pages].
 
 
 A detailed index of the wiki section can be found below:
@@ -20,10 +20,10 @@ A detailed index of the wiki section can be found below:
 link:Docker[Docker]  
 
 
-[[End-User Docs|End-User-Documentation]]  
-[[Developer Docs|Developer-Documentation]]
-* [[Developer Work-Station|Developer-Work-Station]]  
-  * [[How to install|How-to-install]]
+link:End-User-Documentation[End-User Docs]  
+link:Developer-Documentation[Developer Docs]
+* link:Developer-Work-Station[Developer Work-Station]  
+  * link:How-to-install[How to install]
   * [[Docker|Docker]]
     * [[Docker Confluence|Docker-confluence]]
 * [[Product Requirements|Product-Requirements]]
