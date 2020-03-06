@@ -1,10 +1,9 @@
 <svg id="mermaid-1583499964826" width="686" xmlns="http://www.w3.org/2000/svg" height="352" viewBox="0 0 686 352" class="mermaid"><style>
 
 
-
 #mermaid-1583499964826 .label {
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family);
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+  
   color: #333; }
 
 #mermaid-1583499964826 .label text {
@@ -49,8 +48,8 @@
   text-align: center;
   max-width: 200px;
   padding: 2px;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family);
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+  
   font-size: 12px;
   background: #eaf2fb;
   border: 1px solid #26a;
@@ -120,8 +119,8 @@
 #mermaid-1583499964826 .noteText {
   fill: black;
   stroke: none;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family);
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+  
   font-size: 14px; }
 
 #mermaid-1583499964826 .activation0 {
@@ -139,7 +138,7 @@
 
 #mermaid-1583499964826 .mermaid-main-font {
   font-family: "trebuchet ms", verdana, arial;
-  font-family: var(--mermaid-font-family); }
+   }
 
 #mermaid-1583499964826 .section {
   stroke: none;
@@ -172,8 +171,8 @@
   text-anchor: start;
   font-size: 11px;
   text-height: 14px;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 
 #mermaid-1583499964826 .grid .tick {
@@ -181,8 +180,8 @@
   opacity: 0.8;
   shape-rendering: crispEdges; }
 #mermaid-1583499964826   .grid .tick text {
-    font-family: 'trebuchet ms', verdana, arial;
-    font-family: var(--mermaid-font-family); }
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+     }
 
 #mermaid-1583499964826 .grid path {
   stroke-width: 0; }
@@ -200,8 +199,8 @@
 
 #mermaid-1583499964826 .taskText {
   text-anchor: middle;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 .taskText:not([font-size]) {
   font-size: 11px; }
@@ -210,8 +209,8 @@
   fill: #333;
   text-anchor: start;
   font-size: 11px;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 .taskTextOutsideLeft {
   fill: #333;
@@ -337,14 +336,14 @@
   text-anchor: middle;
   font-size: 18px;
   fill: #333;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 g.classGroup text {
   fill: #999;
   stroke: none;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family);
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+  
   font-size: 10px; }
 #mermaid-1583499964826   g.classGroup text .title {
     font-weight: bolder; }
@@ -423,26 +422,26 @@
 #mermaid-1583499964826 .branch-label {
   fill: lightgrey;
   color: lightgrey;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 .pieTitleText {
   text-anchor: middle;
   font-size: 25px;
   fill: #333;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 .slice {
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 g.stateGroup text {
   fill: #999;
   stroke: none;
   font-size: 10px;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 #mermaid-1583499964826 g.stateGroup text {
   fill: #999;
@@ -492,8 +491,8 @@
   fill: black;
   font-size: 10px;
   font-weight: bold;
-  font-family: 'trebuchet ms', verdana, arial;
-  font-family: var(--mermaid-font-family); }
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+   }
 
 :root {
   --mermaid-font-family: '"trebuchet ms", verdana, arial';
