@@ -10,7 +10,7 @@
 This is an overview of the documentation for LivingDoc. It contains two big sections:
 
 *  The {base_url}/livingdoc-documentation/src/docs/asciidoc/index.adoc[End-User Documentation] focuses on topics that are relevant for users of LivingDoc 2, either test engineers or business experts. Its ASCIIDoc-based source is included in the repository.
-*  The (Developer-Documentation)[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains [architectural decisions](https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/tree/master/doc/decisions) besides other [documents](https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/tree/master/doc) and the code documentation is extracted to [GitLab Pages](http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/).
+*  The link:Developer-Documentation[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains [architectural decisions]({base_url}/doc/decisions) besides other [documents]({base_url}/doc) and the code documentation is extracted to [GitLab Pages](http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/).
 
 
 A detailed index of the wiki section can be found below:
