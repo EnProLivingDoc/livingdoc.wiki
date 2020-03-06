@@ -8,24 +8,23 @@ A detailed index of the wiki section can be found below:
 
 ## Index
 
-* [Product Documentation](Product-Documentation)
-  * [Developer Documentation](Product-Documentation/Developer-Documentation)
-    * [Developer Work-Station](Product-Documentation/Developer-Documentation/Developer-Work-Station)  
-      * [How to install](Product-Documentation/Developer-Documentation/Developer-Work-Station/How-to-install)
-      * [Docker](Product-Documentation/Developer-Documentation/Developer-Work-Station/Docker)
-        * [Docker Confluence](Product-Documentation/Developer-Documentation/Developer-Work-Station/Docker/Docker-Confluence)
-    * [Product Requirements](Product-Documentation/Developer-Documentation/Product-Requirements)
-    * [Architecture and Design](Product-Documentation/Developer-Documentation/Architecture-and-Design)
-      * [Architectural Decision Records](Product-Documentation/Developer-Documentation/Architecture-and-Design/ADR)
-    * [Coding Standards](Product-Documentation/Developer-Documentation/Coding-Standards)
-    * [Tests](Product-Documentation/Developer-Documentation/Tests)
-      * [Unit-Tests](Product-Documentation/Developer-Documentation/Tests/Unit-Tests)
-      * [Integration-Tests](Product-Documentation/Developer-Documentation/Tests/Integration-Tests)
-      * [Benchmarks](Product-Documentation/Developer-Documentation/Tests/Benchmarks)
-      * [Test Project](Product-Documentation/Developer-Documentation/Tests/Test-Project)
-    * [Demo-Project](Product-Documentation/Developer-Documentation/Demo-Project)
-    * [API Documentation](Product-Documentation/Developer-Documentation/API-Documentation)
-    * [Continuous Integration](Product-Documentation/Developer-Documentation/Continuous-Integration)
-    * [GitLab-Issues](Product-Documentation/Developer-Documentation/GitLab-Issues)
+[[End-User Docs|End-User-Documentation]]  
+[[Developer Docs|Developer-Documentation]]
+* [[Developer Work-Station|Developer-Work-Station]]  
+  * [[How to install|How-to-install]]
+  * [[Docker|Docker]]
+    * [[Docker Confluence|Docker-confluence]]
+* [[Product Requirements|Product-Requirements]]
+* [[Architecture and Design|Architecture-and-Design]]
+  * [[Architectural Decision Records|ADR]]
+* [[Coding Standards|Coding-Standards]]
+* [[Tests|Tests]]
+  * [[Unit-Tests|Unit-Tests]]
+  * [[Integration-Tests|Integration-Tests]]
+  * [[Benchmarks|Benchmarks]]
+  * [[Test Project|Test-Project]]
+* [[Demo-Project|Demo-Project]]
+* [[API Documentation|API-Documentation]]
+* [[Continuous Integration|Continuous-Integration]]
 
 Please update the index when the structure of pages is changed.
