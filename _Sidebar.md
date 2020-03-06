@@ -6,7 +6,7 @@
       * [[Docker Confluence|Docker-confluence]]
   * [[Product Requirements|Product-Requirements]]
   * [Architecture and Design](Developer-Documentation/Architecture-and-Design.md)
-    * [Architectural Decision Records](Developer-Documentation/Architecture-and-Design/ADR)
+    * [Architectural Decision Records](Product-Documentation/Developer-Documentation/Architecture-and-Design/ADR)
   * [Coding Standards](Developer-Documentation/Coding-Standards)
   * [Tests](Developer-Documentation/Tests)
     * [Unit-Tests](Developer-Documentation/Tests/Unit-Tests)
