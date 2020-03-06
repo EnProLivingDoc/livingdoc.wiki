@@ -1,4 +1,4 @@
-* [End-User Documentation](Product-Documentation/End-User-Documentation)
+* [End-User Documentation](End-User-Documentation)
 * [Developer Documentation](Product-Documentation/Developer-Documentation)
   * [Developer Work-Station](Product-Documentation/Developer-Documentation/Developer-Work-Station)  
     * [How to install](Product-Documentation/Developer-Documentation/Developer-Work-Station/How-to-install)
