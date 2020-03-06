@@ -1,0 +1,8 @@
+The tests of the project are documented here.
+
+Different types of tests in LivingDoc:
+
+* link:Unit-Tests[Unit-Tests]
+* link:Integration-Tests[Integration-Tests]
+* link:Benchmarks[Benchmarks]
+* link:Test-Project[Test Project]
