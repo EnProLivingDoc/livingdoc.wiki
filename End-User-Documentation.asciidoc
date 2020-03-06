@@ -1,0 +1,5 @@
+:base_url: https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master
+
+# User Documentation
+
+The User documentation can be found in the link:{base_url}/livingdoc-documentation/src/docs/asciidoc/index.adoc[documentation subproject].
