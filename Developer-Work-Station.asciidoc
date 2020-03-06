@@ -1,0 +1,5 @@
+This part of the documentation describes how to get everything running that you need for developing LivingDoc.
+
+* link:How-to-install[How to install]
+* link:Docker[Docker]
+** link:Docker-confluence[Docker Confluence]

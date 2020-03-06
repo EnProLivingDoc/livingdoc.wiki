@@ -1,1 +1,0 @@
-This part of the documentation describes how to get everything running that you need for developing LivingDoc.
