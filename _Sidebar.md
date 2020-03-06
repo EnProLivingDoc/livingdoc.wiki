@@ -1,11 +1,11 @@
-* [End-User Documentation](End-User-Documentation)
-* [Developer Documentation](Developer-Documentation)
-  * [Developer Work-Station](Developer-Work-Station)  
-    * [How to install](How-to-install)
-    * [Docker](Developer-Documentation/Developer-Work-Station/Docker)
-      * [Docker Confluence](Developer-Documentation/Developer-Work-Station/Docker/Docker-confluence)
-  * [Product Requirements](Developer-Documentation/Product-Requirements)
-  * [Architecture and Design](Developer-Documentation/Architecture-and-Design)
+* [[End-User Documentation|End-User-Documentation]]
+* [[Developer Documentation|Developer-Documentation]]
+  * [[Developer Work-Station|Developer-Work-Station]]  
+    * [[How to install|How-to-install]]
+    * [[Docker|Docker]]
+      * [[Docker Confluence|Docker-confluence]]
+  * [[Product Requirements|Product-Requirements]]
+  * [Architecture and Design](Developer-Documentation/Architecture-and-Design.md)
     * [Architectural Decision Records](Developer-Documentation/Architecture-and-Design/ADR)
   * [Coding Standards](Developer-Documentation/Coding-Standards)
   * [Tests](Developer-Documentation/Tests)
