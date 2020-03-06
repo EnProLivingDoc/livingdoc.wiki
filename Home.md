@@ -27,12 +27,5 @@ A detailed index of the wiki section can be found below:
     * [API Documentation](Product-Documentation/Developer-Documentation/API-Documentation)
     * [Continuous Integration](Product-Documentation/Developer-Documentation/Continuous-Integration)
     * [GitLab-Issues](Product-Documentation/Developer-Documentation/GitLab-Issues)
-* [Process Documentation](Process-Documentation)
-  * [Stakeholders](Process-Documentation/Stakeholder)
-  * [Communication Channels](Process-Documentation/Communication-Channels)
-  * [Workflow](Process-Documentation/Workflow)
-    * [How to Rebase](Process-Documentation/Workflow/How-To-Rebase)
-  * [Documenting Changes](Process-Documentation/Documenting-Changes)
-  * [Meetings](Process-Documentation/Meetings)
 
 Please update the index when the structure of pages is changed.
