@@ -10,7 +10,7 @@ The graphic shows the class-hierarchy of Examples (named TestData in the code). 
 
 The class-hierarchy for the test-results is similarly structured.
 
-image::EnProLivingDoc/livingdoc/files/architecture.svg[architecture]
+image:files/architecture.svg[architecture]
 
 ## Testflow
 
