@@ -1,6 +1,6 @@
 # Requirements
 
-* [Glossary](https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master/doc/glossary.adoc)
+* link:../blob/master/doc/glossary.adoc[Glossary]
 
 ## Functional requirements
 
