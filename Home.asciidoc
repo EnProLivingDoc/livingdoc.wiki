@@ -1,4 +1,4 @@
-:base_url: https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master/
+:base_url: https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master
 
 `End-User Documentation reference`
 `architectural decisions reference`
@@ -17,11 +17,8 @@ A detailed index of the wiki section can be found below:
 
 ## Index
 
-link:Docker[Docker]  
-
-
-link:End-User-Documentation[End-User Docs]  
-link:Developer-Documentation[Developer Docs]
+### link:End-User-Documentation[End-User Docs]  
+### link:Developer-Documentation[Developer Docs]
 
 * link:Developer-Work-Station[Developer Work-Station]  
 ** link:How-to-install[How to install]
