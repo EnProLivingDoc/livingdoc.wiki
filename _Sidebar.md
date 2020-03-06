@@ -1,5 +1,5 @@
-[[End-User Documentation|End-User-Documentation]]  
-[[Developer Documentation|Developer-Documentation]]
+[[End-User Docs|End-User-Documentation]]  
+[[Developer Docs|Developer-Documentation]]
 * [[Developer Work-Station|Developer-Work-Station]]  
   * [[How to install|How-to-install]]
   * [[Docker|Docker]]
