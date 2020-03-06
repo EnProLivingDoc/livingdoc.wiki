@@ -10,33 +10,7 @@ The graphic shows the class-hierarchy of Examples (named TestData in the code). 
 
 The class-hierarchy for the test-results is similarly structured.
 
-```mermaid
-graph TB
- 
-  subgraph "TestDataResult Tree"
-    DocumentResult --> DecisionTableResult --> RowResult --> FieldResult
-    DocumentResult --> ScenarioResult --> StepResult
-  end
-
-  subgraph "TestData Tree"
-    Document --> DecisionTable --> Row --> Field
-    Document --> Scenario --> Step
-  end
-
-  click DocumentResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/DocumentResult.html" " "
-  click DecisionTableResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/examples/decisiontables/model/DecisionTableResult.html" " "
-  click RowResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/examples/decisiontables/model/RowResult.html" " "
-  click FieldResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/examples/decisiontables/model/FieldResult.html" " "
-  click ScenarioResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/examples/scenarios/model/ScenarioResult.html" " "
-  click StepResult "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/engine/execution/examples/scenarios/model/StepResult.html" " "
-
-  click Document "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/Document.html" " "
-  click DecisionTable "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/model/decisiontable/DecisionTable.html" " "
-  click Row "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/model/decisiontable/Row.html" " "
-  click Field "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/model/decisiontable/Field.html" " "
-  click Scenario "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/model/scenario/Scenario.html" " "
-  click Step "http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/index.html?org/livingdoc/repositories/model/scenario/Scenario.html" " "
-```
+image::../files/architecture.svg[architecture]
 
 ## Testflow
 
@@ -48,27 +22,7 @@ LivingDoc extends the JUnit-engine to execute the tests.
 
 The outcome are results (for details of the types of results, check the graphic above). These results are used to create reports in html or json form. The report types are also extendable (See #29).
 
-```mermaid
-graph LR
-  subgraph "Business Expert"
-    DecisionTable
-    Scenario
-  end  
-  subgraph "Test Engineer"
-    Fixture
-  end  
-
-  subgraph "Report"
-    HTML(HTML Report)
-    JSON(JSON Report)
-  end  
-DecisionTable --> Fixture
-Fixture --> E{JUnit Engine}
-E --> Result
-Result --> HTML
-Scenario --> Fixture
-Result --> JSON
-```
+image::../files/testprocess.svg[testprocess]
   
 ## Submodules
 
@@ -140,7 +94,7 @@ The class `LivingDoc` is used as API entry point. It provides methods to execute
 
 > Package livingdoc-repositories
 
-The repositories package contains the functionality stubs to decide the document type and parse html documents. It uses the [ServiceLoader API](https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html) and [jsoup](https://jsoup.org).
+The repositories package contains the functionality stubs to decide the document type and parse html documents. It uses the https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html[ServiceLoader API] and https://jsoup.org[jsoup].
 
 
 #### File-Repository
