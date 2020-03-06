@@ -1,3 +1,7 @@
+:base_url: https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master
+
+`GitHub Pages reference`
+
 # System Documentation
 
 This document contains the documentation about the system.
