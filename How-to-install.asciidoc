@@ -5,6 +5,7 @@
 Depending on your environment you can use the gradle wrapper `gradlew` and `gradlew.bat` or install gradle globally on your machine.
 For for convenience we will use `gradle` in the rest of the documentation as command name.
 So for example `gradle build` mean:
+
 * Windows wrapper: `gradlew.bat build`
 * Linux wrapper: `./gradlew build`
 * Linux without wrapper: `gradle build`
@@ -20,10 +21,7 @@ After this step the livingdocs Test Framework can be used in other project by im
 
 ## How to run a project with LivingDoc
 
-Running a project with LivingDoc is documented in the [Demo-Project section]
-
-[Demo-Project section]: Product-Documentation/Demo-Project
-
+Running a project with LivingDoc is documented in the link:Demo-Project[Demo-Project section]
 
 ## Known issues
 
