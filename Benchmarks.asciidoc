@@ -1,7 +1,7 @@
 # Benchmarks for LivingDoc
 
 Some components include microbenchmarks that can be used to estimate the performance of parts of the system.
-The benchmarks are implemented using [JMH][]
+The benchmarks are implemented using https://openjdk.java.net/projects/code-tools/jmh/[JMH]
 
 ## Executing the Benchmarks
 
@@ -54,6 +54,4 @@ To get an overview of options for stack, run
 ```shell
 $ java -jar livingdoc-engine/build/lib/livingdoc-engine-2.0-SNAPSHOT-jmh.jar -prof stack:help
 ```
-
-[jmh]: https://openjdk.java.net/projects/code-tools/jmh/
 
