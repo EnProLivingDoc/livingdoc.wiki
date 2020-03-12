@@ -1,4 +1,4 @@
-:base_url: https://github.com/EnProLivingDoc/livingdoc/blob
+:base_url: https://github.com/EnProLivingDoc/livingdoc/blob/master
 
 `End-User Documentation reference`
 `architectural decisions reference`
