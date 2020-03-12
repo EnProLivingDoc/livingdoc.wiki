@@ -11,5 +11,5 @@ Link to (old) LivingDoc: https://testit-livingdoc.atlassian.net/wiki/spaces/CURD
 ## Sourcecode Documentation
 
 Code documentation in JavaDoc and KDoc is extracted with Kotlin Dokka. It can be found here:  
-http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/
+https://enprolivingdoc.github.io/livingdoc/
 
