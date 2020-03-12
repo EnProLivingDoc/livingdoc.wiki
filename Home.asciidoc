@@ -1,4 +1,4 @@
-:base_url: https://gilbert.informatik.uni-stuttgart.de/enpro-ws2019-20/enpro-livingdoc/blob/master
+:base_url: https://github.com/EnProLivingDoc/livingdoc/blob
 
 `End-User Documentation reference`
 `architectural decisions reference`
@@ -10,7 +10,7 @@
 This is an overview of the documentation for LivingDoc. It contains two big sections:
 
 *  The {base_url}/livingdoc-documentation/src/docs/asciidoc/index.adoc[End-User Documentation] focuses on topics that are relevant for users of LivingDoc 2, either test engineers or business experts. Its ASCIIDoc-based source is included in the repository.
-*  The link:Developer-Documentation[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains {base_url}/doc/decisions[architectural decisions] besides other {base_url}/doc[documents] and the code documentation is extracted to http://enpro-ws2019-20.pages.informatik.uni-stuttgart.de/enpro-livingdoc/[GitLab Pages].
+*  The link:Developer-Documentation[Developer Documentation] focuses on topics that are important for developers of LivingDoc 2. In addition, the repository contains {base_url}/doc/decisions[architectural decisions] besides other {base_url}/doc[documents] and the code documentation is extracted to https://enprolivingdoc.github.io/livingdoc/[GitHub Pages].
 
 
 A detailed index of the wiki section can be found below:
