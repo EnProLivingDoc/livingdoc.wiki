@@ -5,6 +5,7 @@ Originally, https://travis-ci.org/[Travis] was used to automate testing after co
 
 ## Current Workflow  
 The CI workflow in GitHub consists of three different jobs:
+
 * Test with JDK
 * Run linter
 * Create KDoc
